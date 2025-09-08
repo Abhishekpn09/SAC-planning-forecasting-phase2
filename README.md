@@ -1,4 +1,5 @@
-SAP Analytics Cloud – Phase 2: Cost Center Planning, Allocations & Validation
+**SAP Analytics Cloud – Phase 2: Cost Center Planning, Allocations & Validation
+**
 Overview
 
 This repository is the Phase 2 continuation of my previous SAP Analytics Cloud (SAC) project, where I initially focused on planning models, forecasting, and interactive stories.
@@ -46,8 +47,9 @@ Applied data locks to safeguard sensitive inputs and ensure secure workflows.
 
 Set up audit checks to track data changes, ensuring compliance and data integrity throughout the planning cycle.
 
-Files Included in the Repository
-1. ACA02_02_COPLANNING1_A252.pdf
+Files Included in the Repository:
+
+1.COPLANNING1 File
 
 Foundational setup for cost center planning, focusing on labor rate calculations and salary expense distributions.
 
@@ -55,7 +57,7 @@ Includes detailed examples for departments like Administration, Marketing, Sales
 
 Informed the setup of dynamic allocation steps based on labor rates and hours.
 
-2. ACA02_02_COPLANNING2_A252.pdf
+2.COPLANNING2 File
 
 Extends cost center planning by adding more expense categories (Salaries, Rent, Travel, IT, Research, Services).
 
@@ -63,7 +65,7 @@ Showcases allocation drivers like headcount, square meters, PCs, and labor hours
 
 Directly informed the design of multi-action workflows and driver-based allocations in SAC.
 
-3. ACA02_02_VALIDATION1N_A252.pdf
+3VALIDATION1 File: 
 
 Focused on validation rules and controlling assignments.
 
