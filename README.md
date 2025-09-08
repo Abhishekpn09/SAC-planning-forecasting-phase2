@@ -1,5 +1,5 @@
-**SAP Analytics Cloud – Phase 2: Cost Center Planning, Allocations & Validation
-**
+SAP Analytics Cloud – Phase 2: Cost Center Planning, Allocations & Validation
+
 Overview
 
 This repository is the Phase 2 continuation of my previous SAP Analytics Cloud (SAC) project, where I initially focused on planning models, forecasting, and interactive stories.
